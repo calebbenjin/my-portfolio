@@ -1,5 +1,145 @@
 export const projects = [
   {
+    slug: "xervices-case-study",
+    category: "Marketplace · Services",
+    role: "Lead Senior Frontend Engineer",
+    title: "Xervices",
+    subtitle: "On-Demand Services Marketplace",
+    siteurl: "",
+    proimg: [
+      { url: "/xervices-app-img.png" },
+      { url: "/xervices-app-img.png" },
+      { url: "/xervices-design.png" },
+      { url: "/xervices-dashboard-app.png" },
+    ],
+    challenge:
+      "Building one admin shell that serves radically different operational domains — live platform monitoring, financial oversight, dispute resolution, CMS, and security controls — without becoming unmaintainable. In parallel: a 22-section conversion funnel that runs rich Framer Motion animations while staying fast on low-bandwidth Nigerian mobile connections.",
+    architectureNote:
+      "Modular admin shell · Domain-isolated Zustand stores per module · JWT ProtectedRoute + MFA dialog + session-expiry event listener · Mapbox GL live job tracking · TanStack Query v5 server state · react-snap pre-rendering + JSON-LD structured data · TipTap rich text CMS",
+    metrics: [
+      { value: "22", label: "section conversion funnel" },
+      { value: "12", label: "admin settings modules" },
+      { value: "6", label: "Nigerian states served" },
+    ],
+    achivement: "What I Built:",
+    stack: [
+      "React 18",
+      "TypeScript 5",
+      "Vite",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Framer Motion",
+      "TanStack Query v5",
+      "Zustand",
+      "React Router v6",
+      "Mapbox GL",
+      "TipTap",
+      "Recharts",
+      "React Hook Form + Zod",
+      "react-snap",
+      "react-helmet-async",
+      "Paystack",
+      "Sonner",
+    ],
+    summary:
+      "Xervices is Nigeria's on-demand service marketplace — connecting customers with verified tradespeople (plumbers, electricians, mechanics, and 10+ other categories) across Lagos, Abuja, Port Harcourt, and beyond. As lead senior frontend engineer, I was the sole architect and implementer across all three web surfaces: the marketing website, the artisan web app, and the internal admin control panel.",
+    tasks: [
+      {
+        title:
+          "Built a 22-section marketing funnel and a separate /pros artisan acquisition page with dual-audience routing.",
+      },
+      {
+        title:
+          "Architected a modular admin control panel serving finance, disputes, security, CMS, and analytics under one shell.",
+      },
+      {
+        title:
+          "Implemented react-snap pre-rendering and JSON-LD structured data for sub-1s FCP on mobile-first connections.",
+      },
+      {
+        title:
+          "Built live job map (Mapbox GL), Paystack chargeback flows, audit logs, MFA, and IP allowlist in the admin.",
+      },
+    ],
+    impact: [
+      {
+        title:
+          "Admin panel manages the full operational backend for a live platform across six Nigerian states.",
+      },
+      {
+        title:
+          "react-snap pre-rendering delivers sub-1s first contentful paint on cold loads for mobile-first users.",
+      },
+      {
+        title:
+          "22-section funnel and /pros page handle both sides of the marketplace from one domain at launch.",
+      },
+    ],
+  },
+
+  {
+    slug: "trubooker-case-study",
+    category: "Transport & Mobility",
+    role: "Frontend Engineer",
+    title: "TruBooker",
+    subtitle: "Multi-Role Transport Booking Platform",
+    siteurl: "https://www.trubooker.com",
+    proimg: [
+      { url: "/trubooker1.png" },
+      { url: "/trubooker2.png" },
+      { url: "/trubooker4.png" },
+      { url: "/trubooker3.png" },
+    ],
+    challenge:
+      "Architecting a multi-role transport platform serving four distinct user types — passengers, drivers, agents, and admins — each with separate application surfaces, GPS-integrated workflows, and real-time scheduling under a unified design system.",
+    architectureNote:
+      "Multi-app role architecture · GPS real-time tracking · Shared component system · Optimistic state updates · Referral earnings engine · API error boundary handling",
+    metrics: [
+      { value: "5,000+", label: "monthly active users" },
+      { value: "<1 min", label: "avg booking time" },
+      { value: "4", label: "distinct app surfaces" },
+    ],
+    achivement: "What I Did:",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Redux Toolkit",
+      "Google Maps API",
+      "Shadcn",
+      "Tailwind CSS",
+    ],
+    summary:
+      "TruBooker is a transport management platform that allows drivers and public corporations to list vehicles, sell tickets, and manage schedules, while agents earn through referrals and passengers book with ease.",
+    tasks: [
+      {
+        title:
+          "Built mobile and web apps for passengers, drivers, agents, and admins.",
+      },
+      {
+        title:
+          "Integrated GPS tracking, real-time scheduling, referral earnings, and ticket sales.",
+      },
+      {
+        title:
+          "Created reusable UI component systems and implemented form validation, state caching, and API error handling.",
+      },
+      {
+        title:
+          "Developed the admin dashboard to manage drivers, trips, finances, and users.",
+      },
+    ],
+    impact: [
+      {
+        title:
+          "Enabled launch of Nigeria's first multi-role bus booking platform with 5,000+ monthly active users.",
+      },
+      {
+        title: "Reduced booking time from 15 mins (manual) to under 1 minute.",
+      },
+    ],
+  },
+
+  {
     slug: "aquatrack-case-study",
     category: "AgriTech SaaS",
     role: "Senior Frontend Engineer",
@@ -118,68 +258,6 @@ export const projects = [
   },
 
   {
-    slug: "trubooker-case-study",
-    category: "Transport & Mobility",
-    role: "Frontend Engineer",
-    title: "TruBooker",
-    subtitle: "Multi-Role Transport Booking Platform",
-    siteurl: "https://www.trubooker.com",
-    proimg: [
-      { url: "/trubooker1.png" },
-      { url: "/trubooker2.png" },
-      { url: "/trubooker4.png" },
-      { url: "/trubooker3.png" },
-    ],
-    challenge:
-      "Architecting a multi-role transport platform serving four distinct user types — passengers, drivers, agents, and admins — each with separate application surfaces, GPS-integrated workflows, and real-time scheduling under a unified design system.",
-    architectureNote:
-      "Multi-app role architecture · GPS real-time tracking · Shared component system · Optimistic state updates · Referral earnings engine · API error boundary handling",
-    metrics: [
-      { value: "5,000+", label: "monthly active users" },
-      { value: "<1 min", label: "avg booking time" },
-      { value: "4", label: "distinct app surfaces" },
-    ],
-    achivement: "What I Did:",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Redux Toolkit",
-      "Google Maps API",
-      "Shadcn",
-      "Tailwind CSS",
-    ],
-    summary:
-      "TruBooker is a transport management platform that allows drivers and public corporations to list vehicles, sell tickets, and manage schedules, while agents earn through referrals and passengers book with ease.",
-    tasks: [
-      {
-        title:
-          "Built mobile and web apps for passengers, drivers, agents, and admins.",
-      },
-      {
-        title:
-          "Integrated GPS tracking, real-time scheduling, referral earnings, and ticket sales.",
-      },
-      {
-        title:
-          "Created reusable UI component systems and implemented form validation, state caching, and API error handling.",
-      },
-      {
-        title:
-          "Developed the admin dashboard to manage drivers, trips, finances, and users.",
-      },
-    ],
-    impact: [
-      {
-        title:
-          "Enabled launch of Nigeria's first multi-role bus booking platform with 5,000+ monthly active users.",
-      },
-      {
-        title: "Reduced booking time from 15 mins (manual) to under 1 minute.",
-      },
-    ],
-  },
-
-  {
     slug: "fiatplug-case-study",
     category: "Fintech",
     role: "Frontend Engineer",
@@ -235,79 +313,6 @@ export const projects = [
       {
         title:
           "Helped streamline gift card processing and reporting for support agents.",
-      },
-    ],
-  },
-
-  {
-    slug: "xervices-case-study",
-    category: "Marketplace · Services",
-    role: "Lead Senior Frontend Engineer",
-    title: "Xervices",
-    subtitle: "On-Demand Services Marketplace",
-    siteurl: "",
-    proimg: [],
-    challenge:
-      "Building one admin shell that serves radically different operational domains — live platform monitoring, financial oversight, dispute resolution, CMS, and security controls — without becoming unmaintainable. In parallel: a 22-section conversion funnel that runs rich Framer Motion animations while staying fast on low-bandwidth Nigerian mobile connections.",
-    architectureNote:
-      "Modular admin shell · Domain-isolated Zustand stores per module · JWT ProtectedRoute + MFA dialog + session-expiry event listener · Mapbox GL live job tracking · TanStack Query v5 server state · react-snap pre-rendering + JSON-LD structured data · TipTap rich text CMS",
-    metrics: [
-      { value: "22", label: "section conversion funnel" },
-      { value: "12", label: "admin settings modules" },
-      { value: "6", label: "Nigerian states served" },
-    ],
-    achivement: "What I Built:",
-    stack: [
-      "React 18",
-      "TypeScript 5",
-      "Vite",
-      "Tailwind CSS",
-      "Shadcn UI",
-      "Framer Motion",
-      "TanStack Query v5",
-      "Zustand",
-      "React Router v6",
-      "Mapbox GL",
-      "TipTap",
-      "Recharts",
-      "React Hook Form + Zod",
-      "react-snap",
-      "react-helmet-async",
-      "Paystack",
-      "Sonner",
-    ],
-    summary:
-      "Xervices is Nigeria's on-demand service marketplace — connecting customers with verified tradespeople (plumbers, electricians, mechanics, and 10+ other categories) across Lagos, Abuja, Port Harcourt, and beyond. As lead senior frontend engineer, I was the sole architect and implementer across all three web surfaces: the marketing website, the artisan web app, and the internal admin control panel.",
-    tasks: [
-      {
-        title:
-          "Built a 22-section marketing funnel and a separate /pros artisan acquisition page with dual-audience routing.",
-      },
-      {
-        title:
-          "Architected a modular admin control panel serving finance, disputes, security, CMS, and analytics under one shell.",
-      },
-      {
-        title:
-          "Implemented react-snap pre-rendering and JSON-LD structured data for sub-1s FCP on mobile-first connections.",
-      },
-      {
-        title:
-          "Built live job map (Mapbox GL), Paystack chargeback flows, audit logs, MFA, and IP allowlist in the admin.",
-      },
-    ],
-    impact: [
-      {
-        title:
-          "Admin panel manages the full operational backend for a live platform across six Nigerian states.",
-      },
-      {
-        title:
-          "react-snap pre-rendering delivers sub-1s first contentful paint on cold loads for mobile-first users.",
-      },
-      {
-        title:
-          "22-section funnel and /pros page handle both sides of the marketplace from one domain at launch.",
       },
     ],
   },

@@ -81,8 +81,8 @@ const IntroSection = () => {
         variants={fadeIn}
         custom={0}
       >
-        I&apos;m passionate about understanding how things work and using
-        technology to solve meaningful problems.
+        I&apos;m passionate about understanding how things work, building great
+        products, and using technology to solve meaningful business problems.
       </motion.p>
 
       {/* Bio */}
@@ -92,41 +92,61 @@ const IntroSection = () => {
         custom={1}
       >
         <p>
-          Beyond writing code, I help non-technical founders transform ambitious
-          ideas into scalable SaaS products, from strategy and architecture to
-          launch at{" "}
+          I&apos;m a hands-on{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            Senior Frontend / Product Engineer
+          </span>{" "}
+          with 6+ years of experience building and owning production
+          applications with{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            React, Next.js, TypeScript, and modern web technologies. Currently,
+            exploring DevOps, cloud architecture, and AI-assisted development to
+            build better products faster
+          </span>
+          .
+        </p>
+        <p>
+          At{" "}
           <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
             EachBlock
           </span>
-          , while they focus on distribution & marketing.
+          , I work across product strategy, architecture, and leading the
+          engineering team, taking products from ambiguous ideas through
+          implementation and launch. I work closely with founders and
+          non-technical stakeholders, turning business requirements into clear
+          technical decisions and reliable software.
         </p>
         <p>
-          When I&apos;m not building for founders, I&apos;m creating SaaS
-          products of my own with the goal of building a portfolio of businesses
-          that generate over $100K in MRR. 🎯{" "}
+          I care deeply about{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            ownership
+          </span>
+          . I don&apos;t just write features; I think about the product as a
+          whole, its architecture, performance, maintainability, user
+          experience, and how it can continue to evolve as the business grows.
+        </p>
+        <p>
+          I also use AI coding tools such as{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            Claude Code
+          </span>{" "}
+          as part of my everyday development workflow, helping me move faster
+          while keeping engineering quality and thoughtful decision-making at
+          the center.
+        </p>
+        <p>
+          Outside of client and product work, I&apos;m building SaaS products of
+          my own, with a long-term goal of creating a portfolio of businesses
+          generating{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            $100K+ in MRR
+          </span>
+          . 🎯{" "}
           <Link href="/my-saas-projects">
             <span className="text-zinc-600 font-bold underline dark:text-zinc-400 text-sm">
               You can find them here.
             </span>
           </Link>
-        </p>
-
-        {/* <p>
-          Senior Frontend Engineer with 6+ years of experience shipping
-          production-grade applications across fintech, logistics, agritech, and
-          SaaS. I founded{" "}
-          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
-            EachBlock
-          </span>
-          , a development studio where I&apos;ve led MVP builds and full-scale
-          products for startups across Nigeria, Canada, the US, and Europe.
-        </p> */}
-
-        <p>
-          I work directly with CTOs and founders to make fast, high-quality
-          architectural decisions — from choosing the right rendering strategy
-          to designing component systems that scale across multiple apps and
-          user roles.
         </p>
       </motion.div>
 
