@@ -28,7 +28,7 @@ const UserProfile = () => {
         transition={{ duration: 0.55, ease: "easeOut" }}
         className="flex flex-col items-center text-center lg:pt-16"
       >
-        <div className="w-32 h-32 sm:w-40 sm:h-40 xl:w-48 xl:h-48 rounded-full overflow-hidden ring-1 ring-black/10 dark:ring-white/10 border-4 border-zinc-100 dark:border-zinc-800 shadow-lg">
+        <div className="w-32 h-32 sm:w-40 sm:h-40 xl:w-50 xl:h-50 rounded-full overflow-hidden ring-1 ring-black/10 dark:ring-white/10 border-4 border-zinc-100 dark:border-orange-500 shadow-lg">
           <Image
             src="/caleb-profile-image.jpg"
             alt="Caleb Benjamin"
@@ -39,7 +39,7 @@ const UserProfile = () => {
           />
         </div>
         <div className="mt-8 flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+          <span className="w-4 h-4 rounded-full bg-orange-500 animate-pulse" />
           <span className="text-xs text-zinc-600 dark:text-zinc-400 uppercase tracking-widest font-medium">
             Open to DevOps Engineer Roles
           </span>
