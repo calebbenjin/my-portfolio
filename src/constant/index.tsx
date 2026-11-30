@@ -386,3 +386,82 @@ export const projects = [
     ],
   },
 ];
+
+// Blog posts shown in the Writing section. Add `href` (and `date`) when a post is
+// published; posts without an `href` show as "Coming soon".
+export type BlogPost = {
+  title: string;
+  excerpt: string;
+  topic: string;
+  date?: string;
+  readTime?: string;
+  href?: string;
+};
+
+export const blogPosts: BlogPost[] = [
+  {
+    title: "From frontend to DevOps: why I'm making the switch",
+    excerpt:
+      "Six years of shipping React apps taught me that most releases break after the code is written. Here's why I'm moving closer to the pipeline.",
+    topic: "Career",
+  },
+  {
+    title: "My first CI/CD pipeline with GitHub Actions",
+    excerpt:
+      "Lint, test, build, and deploy a Next.js app on every pull request, and what I learned setting it up.",
+    topic: "DevOps",
+  },
+  {
+    title: "Dockerizing a Next.js app for production",
+    excerpt:
+      "Multi-stage builds, smaller images, and running as a non-root user, explained by someone learning it for the first time.",
+    topic: "DevOps",
+  },
+  {
+    title: "AWS fundamentals for frontend engineers",
+    excerpt:
+      "VPCs, subnets, IAM, and where your app actually runs, mapped to things frontend engineers already know.",
+    topic: "Cloud",
+  },
+  {
+    title: "Designing a checkout that survives interruptions",
+    excerpt:
+      "How Flowboc lets students pick up a class booking where they left off when a payment is interrupted.",
+    topic: "Frontend",
+  },
+  {
+    title: "Treating every product as a hypothesis",
+    excerpt:
+      "How we validate ideas at eachblock before building them out, and what we learned from Flowboc's first users.",
+    topic: "Startups",
+  },
+];
+
+// Products shown in the Product Launches section. `launched` is optional; add it
+// once there's a public launch date.
+export type Launch = {
+  name: string;
+  tagline: string;
+  description: string;
+  status: "Live" | "In validation" | "Building";
+  launched?: string;
+  href?: string;
+  image?: { src: string; alt: string; width: number; height: number };
+};
+
+export const launches: Launch[] = [
+  {
+    name: "Flowboc",
+    tagline: "Bookings and payments for wellness and fitness coaches",
+    description:
+      "Coaches share one link where clients see the schedule, reserve a spot, and pay for classes. We're testing it with real coaches and their students before building it out further.",
+    status: "Live",
+    href: "https://www.flowboc.com",
+    image: {
+      src: "/flowboc-dashboard.png",
+      alt: "Flowboc dashboard showing upcoming classes, recent bookings, and a mobile booking page preview",
+      width: 1600,
+      height: 955,
+    },
+  },
+];

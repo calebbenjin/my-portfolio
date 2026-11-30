@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { PiAddressBookLight } from "react-icons/pi";
-import { TfiEmail } from "react-icons/tfi";
+import EmailContact from "./EmailContact";
 import { AiOutlineLinkedin } from "react-icons/ai";
 import { motion } from "framer-motion";
 import Link from "next/link";
@@ -19,11 +19,6 @@ const fadeIn = {
 };
 
 const externalLinks = [
-  {
-    icon: <TfiEmail size={14} />,
-    label: "Email me",
-    href: "mailto:calebbenjin@gmail.com",
-  },
   {
     icon: <AiOutlineLinkedin size={14} />,
     label: "LinkedIn",
@@ -80,6 +75,7 @@ const WorkTogetherSection = () => {
             Resume
           </button>
 
+          <EmailContact className="flex items-center gap-2 text-sm text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-600 rounded-lg px-4 py-2 hover:bg-zinc-50 dark:hover:bg-zinc-900 hover:border-zinc-300 dark:hover:border-zinc-700 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-200" />
           {externalLinks.map((link, i) => (
             <Link
               key={i}

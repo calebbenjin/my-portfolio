@@ -34,6 +34,11 @@ const competencies = [
     detail:
       "REST APIs, Firebase real-time sync, payment gateways, geolocation APIs, GPS tracking systems",
   },
+  {
+    area: "DevOps (In Progress)",
+    detail:
+      "CI/CD pipelines, Docker, Git workflows, cloud fundamentals (AWS), infrastructure as code, Linux & scripting",
+  },
 ];
 
 // const aiTools = [
@@ -99,22 +104,43 @@ const IntroSection = () => {
           with 6+ years of experience building and owning production
           applications with{" "}
           <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
-            React, Next.js, TypeScript, and modern web technologies. Currently,
-            exploring DevOps, cloud architecture, and AI-assisted development to
-            build better products faster
+            React, Next.js, TypeScript, and modern web technologies
           </span>
-          .
+          . I&apos;m now pivoting into{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            DevOps
+          </span>
+          , actively building skills in CI/CD, containerization, cloud
+          infrastructure, and automation, and I&apos;m{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            open to DevOps internship opportunities
+          </span>{" "}
+          where I can bring my frontend engineering rigor to infrastructure and
+          platform work.
         </p>
         <p>
-          At{" "}
+          For my love for products, I founded{" "}
           <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
-            EachBlock
+            eachblock
           </span>
-          , I work across product strategy, architecture, and leading the
-          engineering team, taking products from ambiguous ideas through
-          implementation and launch. I work closely with founders and
-          non-technical stakeholders, turning business requirements into clear
-          technical decisions and reliable software.
+          , which focuses on building SaaS products for small businesses. But
+          now, we are focused more on being a technology business reseach
+          centered, this means we treat every product as hypothesis, we find a
+          new idea and validate it and test it with real users, and if it works
+          we build it out and scale it. We are currently working on a product
+          called{" "}
+          <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
+            Flowboc
+          </span>
+          , which is a SaaS product that helps wellness coaches, and fitness
+          coaches manage manage their clients, accept payments for classes, and
+          sell their own products. We are currently in the process of validating
+          the product and testing it with real users, and if it works we will
+          build it out and scale it. At , I work across product strategy,
+          architecture, and leading the engineering team, taking products from
+          ambiguous ideas through implementation and launch. I work closely with
+          founders and non-technical stakeholders, turning business requirements
+          into clear technical decisions and reliable software.
         </p>
         <p>
           I care deeply about{" "}
@@ -125,7 +151,7 @@ const IntroSection = () => {
           whole, its architecture, performance, maintainability, user
           experience, and how it can continue to evolve as the business grows.
         </p>
-        <p>
+        {/* <p>
           I also use AI coding tools such as{" "}
           <span className="text-zinc-900 dark:text-zinc-100 font-semibold">
             Claude Code
@@ -133,7 +159,7 @@ const IntroSection = () => {
           as part of my everyday development workflow, helping me move faster
           while keeping engineering quality and thoughtful decision-making at
           the center.
-        </p>
+        </p> */}
         <p>
           Outside of client and product work, I&apos;m building SaaS products of
           my own, with a long-term goal of creating a portfolio of businesses

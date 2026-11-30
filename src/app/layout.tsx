@@ -17,15 +17,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Caleb Benjamin — Senior Frontend Engineer",
+  title: "Caleb Benjamin — Frontend Engineer, Pivoting to DevOps",
   description:
-    "Senior Frontend Engineer specialising in React, TypeScript & Next.js. 6+ years building scalable products in fintech, SaaS, and logistics.",
+    "Senior Frontend Engineer (React, TypeScript & Next.js) with 6+ years building scalable products in fintech, SaaS, and logistics — now pivoting into DevOps and open to DevOps internship opportunities.",
   openGraph: {
     type: "website",
     url: "https://calebbenjamin.vercel.app",
-    title: "Caleb Benjamin — Senior Frontend Engineer",
+    title: "Caleb Benjamin — Frontend Engineer, Pivoting to DevOps",
     description:
-      "Senior Frontend Engineer specialising in React, TypeScript & Next.js. 6+ years building scalable products in fintech, SaaS, and logistics.",
+      "Senior Frontend Engineer (React, TypeScript & Next.js) with 6+ years building scalable products in fintech, SaaS, and logistics — now pivoting into DevOps and open to DevOps internship opportunities.",
     images: [
       {
         url: "https://res.cloudinary.com/calebcloud/image/upload/v1742071730/WhatsApp_Image_2025-03-15_at_21.46.23_fca5f021_ammmlp.jpg",
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Caleb Benjamin — Senior Frontend Engineer",
+    title: "Caleb Benjamin — Frontend Engineer, Pivoting to DevOps",
     description:
-      "Senior Frontend Engineer specialising in React, TypeScript & Next.js. 6+ years building scalable products in fintech, SaaS, and logistics.",
+      "Senior Frontend Engineer (React, TypeScript & Next.js) with 6+ years building scalable products in fintech, SaaS, and logistics — now pivoting into DevOps and open to DevOps internship opportunities.",
     images: [
       {
         url: "https://res.cloudinary.com/calebcloud/image/upload/v1742071730/WhatsApp_Image_2025-03-15_at_21.46.23_fca5f021_ammmlp.jpg",

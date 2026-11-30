@@ -183,7 +183,9 @@ const HeroPage = () => {
             >
               🚀 Let&apos;s connect! I&apos;m always open to collaborating with
               founders, teams, and innovators who want to bring new ideas to
-              market or scale existing products.
+              market or scale existing products. I&apos;m also currently
+              pivoting from frontend into DevOps and actively open to DevOps
+              internship opportunities.
             </motion.h1>
             <div className="w-full flex flex-wrap gap-4 items-center md:mb-1 mb-10">
               {socialLinks.map((link, index) => (

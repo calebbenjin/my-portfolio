@@ -1,5 +1,7 @@
+import BlogSection from "@/components/BlogSection";
 import Footer from "@/components/Footer";
 import IntroSection from "@/components/IntroSection";
+import LaunchesSection from "@/components/LaunchesSection";
 import Nav from "@/components/Nav";
 import PageLoader from "@/components/PageLoader";
 import ProjectSections from "@/components/ProjectSections";
@@ -13,9 +15,11 @@ export default function Home() {
       <Nav />
       <main className="mx-auto lg:w-[52%] w-11/12 pt-24 pb-4">
         <UserProfile />
-        <IntroSection />
-        <ProjectSections />
-        <WorkTogetherSection />
+        <BlogSection />
+        <LaunchesSection />
+        {/* <IntroSection /> */}
+        {/* <ProjectSections /> */}
+        {/* <WorkTogetherSection /> */}
         <Footer />
       </main>
     </>
